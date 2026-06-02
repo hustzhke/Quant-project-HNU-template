@@ -1,0 +1,6 @@
+assignment01:
+- 'assignment01/**'
+tools:
+- 'tools/**'
+ci:
+- '.github/**'

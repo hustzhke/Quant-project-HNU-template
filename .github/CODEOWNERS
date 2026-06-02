@@ -1,0 +1,10 @@
+# 根据课程角色替换为真实 GitHub 账号
+# 作业目录：助教审核
+assignment*/submissions/* @teaching-assistants
+
+# 作业说明：授课老师审核
+assignment*/instructions.md @instructor
+
+# 工具脚本与CI：维护者审核
+tools/* @maintainers
+.github/* @maintainers
